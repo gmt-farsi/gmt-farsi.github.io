@@ -1,4 +1,4 @@
-.PHONY: setup download-data validate-data figures test docs serve clean
+.PHONY: setup download-data validate-data figures test docs publish serve clean
 
 PYTHON ?= /raid-manaslu/maref/Software/anaconda3/envs/sp/bin/python
 MKDOCS ?= /home/student/maref/.local/venvs/gmt-farsi-docs/bin/mkdocs
@@ -23,6 +23,9 @@ test:
 
 docs:
 	$(MKDOCS) build --strict
+
+publish:
+	bash scripts/push_gmt_farsi.sh --update-pr-and-pages
 
 serve:
 	$(MKDOCS) serve -a 127.0.0.1:8000
