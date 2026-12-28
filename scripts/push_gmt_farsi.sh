@@ -45,6 +45,7 @@ rebuild_and_stage_pages() {
   git -C "${GMT_REPO}" worktree add "${WT}" gh-pages >/dev/null
   find "${WT}" -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
   cp -r "${REPO}/site/." "${WT}/"
+  find "${WT}" -name '__pycache__' -o -name '*.pyc' | xargs -r rm -rf
   touch "${WT}/.nojekyll"
   git -C "${WT}" add -A
   if ! git -C "${WT}" diff --cached --quiet; then
