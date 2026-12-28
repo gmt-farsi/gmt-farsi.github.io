@@ -5,6 +5,12 @@
 !!! info "پروژه مستقل جامعه‌محور و اصول بازتولیدپذیری"
     **GMT-Farsi** یک پروژه علمی مستقل است و وابستگی رسمی به تیم مرکزی GMT ندارد. تمامی نقشه‌های این اطلس به‌طور مستقل از **داده‌های عددی واقعی و معتبر** (GEM Active Faults، USGS ComCat، Global CMT، UNR MIDAS GNSS، SRTM15، Sandwell/Smith Gravity و Cliopatria Historical GIS) با **GMT 6.8.0** تولید، اجرا و به صورت چشمی اعتبارسنجی شده‌اند. هیچ داده، مرز تاریخی، نرخ لغزش یا عدم‌قطعیتی جعل یا استنباط نشده است.
 
+<div class="download-bar">
+  <a class="dl-btn dl-btn-primary" href="downloads/">⬇️ دانلود مستقیم تمام اسکریپت‌ها و مثال‌ها (.sh / .py)</a>
+  <a class="dl-btn" href="assets/scripts/gmt_persian.py" download="gmt_persian.py">✍️ دانلود ابزار نگارش فارسی (gmt_persian.py)</a>
+  <a class="dl-btn" href="gallery/">🗺️ مشاهده گالری کامل نقشه‌ها</a>
+</div>
+
 ---
 
 ## بخش‌های اصلی پلتفرم

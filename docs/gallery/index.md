@@ -2,6 +2,11 @@
 
 تمامی ۱۷ تصویر زیر به‌طور واقعی با **GMT `6.8.0`** و **PyGMT `v0.16.0`** از داده‌های عددی واقعی اجرا، ذخیره و پیش از انتشار **به‌صورت چشمی بررسی** شده‌اند. هیچ تصویر تزیینی یا ساختگی در این گالری وجود ندارد.
 
+<div class="download-bar">
+  <a class="dl-btn dl-btn-primary" href="../downloads/">⬇️ فهرست دانلود مستقیم تمام ۱۳ اسکریپت مثال‌ها و کدهای پایتون</a>
+  <a class="dl-btn" href="../assets/scripts/gmt_persian.py" download="gmt_persian.py">✍️ دانلود مستقیم gmt_persian.py</a>
+</div>
+
 <div class="atlas-grid">
   <div class="atlas-card">
     <a href="../getting-started/first-iran-map/"><img src="../assets/figures/fig01_iran_topography.png" alt="توپوگرافی ایران"></a>

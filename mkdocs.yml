@@ -75,6 +75,7 @@ plugins:
 
 nav:
   - خانه: index.md
+  - دانلود کدها و مثال‌ها: downloads/index.md
   - شروع کار با GMT:
       - نصب و تنظیم GMT 6.8: getting-started/installation.md
       - نگارش و فونت‌های فارسی در GMT: getting-started/persian-typography.md

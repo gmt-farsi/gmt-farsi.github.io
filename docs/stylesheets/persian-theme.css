@@ -220,3 +220,36 @@ body, .md-typeset {
   overflow-x: auto;
   white-space: pre;
 }
+
+/* Direct Download Action Bar */
+.download-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 1rem 0 1.25rem;
+}
+.dl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.55rem 1rem;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  border: 1px solid var(--md-primary-fg-color);
+  color: var(--md-primary-fg-color) !important;
+  background: transparent;
+  transition: all 0.16s ease;
+}
+.dl-btn:hover {
+  background: rgba(0, 150, 136, 0.12);
+  transform: translateY(-1px);
+}
+.dl-btn-primary {
+  background: var(--md-primary-fg-color) !important;
+  color: #ffffff !important;
+}
+.dl-btn-primary:hover {
+  opacity: 0.92;
+}
