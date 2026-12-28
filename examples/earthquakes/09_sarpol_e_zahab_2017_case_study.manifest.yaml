@@ -1,0 +1,14 @@
+id: 09_sarpol_e_zahab_2017_case_study
+script: examples/earthquakes/09_sarpol_e_zahab_2017_case_study.sh
+figure: docs/assets/figures/fig09_sarpol_e_zahab_2017.png
+topic: Earthquake Case Study
+datasets:
+- usgs_sarpol_2017_sequence
+- usgs_gcmt_focal_mechanisms
+- gem_global_active_faults
+tutorial_page: seismology/sarpol-e-zahab-2017.md
+gmt_version_verified: 6.8.0_1279fa3_2026.12.27
+pygmt_version_verified: 0.16.0
+execution_status: verified
+visual_qa_status: inspected_passed
+license_code: MIT

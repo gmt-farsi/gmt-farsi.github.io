@@ -1,0 +1,13 @@
+id: 10_iran_gravity_makran_profile
+script: examples/gravity/10_iran_gravity_makran_profile.sh
+figure: docs/assets/figures/fig10_gravity_makran_profile.png
+topic: Gravity & Subduction
+datasets:
+- gmt_earth_faa
+- gmt_earth_relief
+tutorial_page: geodynamics/gravity-makran.md
+gmt_version_verified: 6.8.0_1279fa3_2026.12.27
+pygmt_version_verified: 0.16.0
+execution_status: verified
+visual_qa_status: inspected_passed
+license_code: MIT

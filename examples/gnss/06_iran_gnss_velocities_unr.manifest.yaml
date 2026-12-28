@@ -1,0 +1,13 @@
+id: 06_iran_gnss_velocities_unr
+script: examples/gnss/06_iran_gnss_velocities_unr.sh
+figure: docs/assets/figures/fig06_iran_gnss_velocities_unr.png
+topic: GNSS & Geodesy
+datasets:
+- unr_midas_eu_velocities
+- unr_station_llh
+tutorial_page: geodesy/iran-gnss-velocities.md
+gmt_version_verified: 6.8.0_1279fa3_2026.12.27
+pygmt_version_verified: 0.16.0
+execution_status: verified
+visual_qa_status: inspected_passed
+license_code: MIT

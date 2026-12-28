@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use GMT-Farsi scripts, atlases, or Persian typography tools, please cite this repository as well as all original dataset publications."
+title: "GMT-Farsi: Persian Scientific Cartography, Digital Geoscience Atlas of Iran and Western Asia, and Historical GIS Atlas"
+type: software
+authors:
+  - family-names: "Mohseni Aref"
+    given-names: "Mohammad"
+    email: "mohseni.aref@gmail.com"
+repository-code: "https://github.com/mohseniaref-InSAR/GMT-Farsi"
+url: "https://mohseniaref-insar.github.io/GMT-Farsi/"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-28"
+keywords:
+  - GMT
+  - PyGMT
+  - Persian cartography
+  - Iran geoscience
+  - Active tectonics
+  - GNSS
+  - Seismology
+  - Historical GIS

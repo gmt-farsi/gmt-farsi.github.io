@@ -1,0 +1,9 @@
+site/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.tmp
+gmt.history
+gmt.conf
+.venv*/
+docs/assets/figures/*.pdf

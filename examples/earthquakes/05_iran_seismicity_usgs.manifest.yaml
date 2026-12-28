@@ -1,0 +1,13 @@
+id: 05_iran_seismicity_usgs
+script: examples/earthquakes/05_iran_seismicity_usgs.sh
+figure: docs/assets/figures/fig05_iran_seismicity_usgs.png
+topic: Seismology
+datasets:
+- usgs_iran_earthquakes_m4
+- gem_global_active_faults
+tutorial_page: seismology/iran-seismicity.md
+gmt_version_verified: 6.8.0_1279fa3_2026.12.27
+pygmt_version_verified: 0.16.0
+execution_status: verified
+visual_qa_status: inspected_passed
+license_code: MIT

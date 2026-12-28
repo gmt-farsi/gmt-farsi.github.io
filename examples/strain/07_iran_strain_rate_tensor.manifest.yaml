@@ -1,0 +1,12 @@
+id: 07_iran_strain_rate_tensor
+script: examples/strain/07_iran_strain_rate_tensor.sh
+figure: docs/assets/figures/fig07_iran_strain_rate_tensor.png
+topic: Crustal Strain Rate
+datasets:
+- unr_midas_eu_velocities
+tutorial_page: geodesy/strain-rate-tensor.md
+gmt_version_verified: 6.8.0_1279fa3_2026.12.27
+pygmt_version_verified: 0.16.0
+execution_status: verified
+visual_qa_status: inspected_passed
+license_code: MIT

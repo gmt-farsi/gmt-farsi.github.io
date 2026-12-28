@@ -1,0 +1,13 @@
+id: 02_iran_active_faults_gem
+script: examples/faults/02_iran_active_faults_gem.sh
+figure: docs/assets/figures/fig02_iran_active_faults_gem.png
+topic: Active Tectonics
+datasets:
+- gem_global_active_faults
+- gmt_earth_relief
+tutorial_page: tectonics/iran-active-faults.md
+gmt_version_verified: 6.8.0_1279fa3_2026.12.27
+pygmt_version_verified: 0.16.0
+execution_status: verified
+visual_qa_status: inspected_passed
+license_code: MIT

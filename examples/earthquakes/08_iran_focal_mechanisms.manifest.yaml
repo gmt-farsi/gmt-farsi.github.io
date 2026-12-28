@@ -1,0 +1,12 @@
+id: 08_iran_focal_mechanisms
+script: examples/earthquakes/08_iran_focal_mechanisms.sh
+figure: docs/assets/figures/fig08_iran_focal_mechanisms.png
+topic: Focal Mechanisms
+datasets:
+- usgs_gcmt_focal_mechanisms
+tutorial_page: seismology/iran-focal-mechanisms.md
+gmt_version_verified: 6.8.0_1279fa3_2026.12.27
+pygmt_version_verified: 0.16.0
+execution_status: verified
+visual_qa_status: inspected_passed
+license_code: MIT

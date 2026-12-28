@@ -1,0 +1,114 @@
+site_name: "GMT-Farsi — جی‌ام‌تی فارسی"
+site_description: "پلتفرم متن‌باز نقشه‌نگاری علمی فارسی با GMT 6 و PyGMT، اطلس دیجیتال علوم زمین ایران و غرب آسیا و اطلس تاریخی ایران"
+site_author: "Mohammad Mohseni Aref & GMT-Farsi Contributors"
+site_url: "https://mohseniaref-insar.github.io/GMT-Farsi/"
+repo_name: "mohseniaref-InSAR/GMT-Farsi"
+repo_url: "https://github.com/mohseniaref-InSAR/GMT-Farsi"
+edit_uri: "edit/main/docs/"
+
+copyright: "GMT-Farsi یک پروژه مستقل و جامعه‌محور است و وابستگی رسمی به تیم اصلی GMT ندارد. کدها با مجوز MIT، مستندات CC-BY-4.0 و داده‌ها تابع مجوز منبع اصلی خود هستند."
+
+theme:
+  name: material
+  language: fa
+  direction: rtl
+  font: false
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: تغییر به حالت تاریک
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: تغییر به حالت روشن
+
+extra_css:
+  - stylesheets/persian-theme.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - javascripts/interactive-tools.js
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+plugins:
+  - search:
+      lang: en
+      separator: '[\s\u200c\-,:!=\[\]()"/]+'
+
+nav:
+  - خانه: index.md
+  - شروع کار با GMT:
+      - نصب و تنظیم GMT 6.8: getting-started/installation.md
+      - نگارش و فونت‌های فارسی در GMT: getting-started/persian-typography.md
+      - اولین نقشه توپوگرافی ایران: getting-started/first-iran-map.md
+  - آموزش و مرجع GMT:
+      - نقشه راه آموزش‌های پایه و گالری رسمی: tutorials/index.md
+      - مرجع دستورات کلیدی GMT 6: modules/index.md
+      - آموزش PyGMT: pygmt/index.md
+  - زمین‌ساخت و گسل‌ها:
+      - اطلس گسل‌های فعال ایران (GEM): tectonics/iran-active-faults.md
+      - استاندارد نمادهای زمین‌شناسی گسل‌ها: tectonics/fault-symbols.md
+      - نقشه زمین‌ساخت و توپوگرافی سه‌بعدی زاگرس: tectonics/zagros-3d-faults.md
+  - ژئودزی و GNSS:
+      - میدان سرعت GNSS ایران و غرب آسیا (UNR MIDAS): geodesy/iran-gnss-velocities.md
+      - بیضی‌های عدم‌قطعیت و تانسور نرخ کرنش پوسته: geodesy/strain-rate-tensor.md
+      - قطب اویلر و حرکت نسبی صفحه عربستان–اوراسیا: geodesy/euler-pole-plate-motion.md
+  - لرزه‌شناسی:
+      - اطلس لرزه‌خیزی دستگاهی ایران (USGS): seismology/iran-seismicity.md
+      - سازوکار کانونی و تانسور گشتاور (Global CMT): seismology/iran-focal-mechanisms.md
+      - مطالعه موردی زمین‌لرزه ۱۳۹۶ سرپل ذهاب: seismology/sarpol-e-zahab-2017.md
+  - ژئودینامیک، InSAR و ژئومورفولوژی:
+      - آنومالی گرانی، ژئوئید و ساختار مکران: geodynamics/gravity-makran.md
+      - ناهمسانگردی لرزه‌ای و توموگرافی: geodynamics/anisotropy-tomography.md
+      - تداخل‌سنجی راداری (InSAR) و تلفیق با GNSS: insar/index.md
+      - ژئومورفولوژی و تحلیل‌های محیطی ایران: geomorphology/index.md
+  - اطلس تاریخی ایران:
+      - مبانی علمی و عدم‌قطعیت در GIS تاریخی: historical/index.md
+      - قلمرو هخامنشیان و ساسانیان (Cliopatria): historical/persian-empires.md
+      - خط زمانی تعاملی و انیمیشن‌های علمی–تاریخی: animations/index.md
+  - گالری، داده‌ها و منابع:
+      - گالری نقشه‌های اعتبارسنجی‌شده: gallery/index.md
+      - بازتولید شکل‌های مقالات علمی: reproductions/index.md
+      - بانک داده‌های علوم زمین ایران: datasets/index.md
+      - ابزارهای تعاملی GMT: tools/index.md
+      - واژه‌نامه فارسی–انگلیسی: glossary/index.md
+      - منابع علمی و مرور ادبیات: references/index.md
+      - مشارکت و مجوزها: contributing/index.md

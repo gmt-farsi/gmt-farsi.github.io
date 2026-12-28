@@ -1,0 +1,13 @@
+id: 04_zagros_3d_terrain_faults
+script: examples/faults/04_zagros_3d_terrain_faults.sh
+figure: docs/assets/figures/fig04_zagros_3d_terrain_faults.png
+topic: 3D Terrain & Faults
+datasets:
+- gem_global_active_faults
+- gmt_earth_relief
+tutorial_page: tectonics/zagros-3d-faults.md
+gmt_version_verified: 6.8.0_1279fa3_2026.12.27
+pygmt_version_verified: 0.16.0
+execution_status: verified
+visual_qa_status: inspected_passed
+license_code: MIT

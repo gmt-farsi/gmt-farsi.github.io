@@ -1,0 +1,13 @@
+id: 11_iran_historical_atlas_cliopatria
+script: examples/historical/11_iran_historical_atlas_cliopatria.sh
+figure: docs/assets/figures/hist_achaemenid_500bce.png
+topic: Historical GIS
+datasets:
+- cliopatria_v1_1_wgs84
+- gmt_earth_relief
+tutorial_page: historical/persian-empires.md
+gmt_version_verified: 6.8.0_1279fa3_2026.12.27
+pygmt_version_verified: 0.16.0
+execution_status: verified
+visual_qa_status: inspected_passed
+license_code: MIT

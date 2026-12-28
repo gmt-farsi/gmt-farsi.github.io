@@ -1,0 +1,15 @@
+figure_title,primary_doi,reproduction_classification,status,generated_figure
+GEM Active Fault Atlas of Iran,10.1177/8755293020944182,Exact numerical reproduction,completed_visually_verified,docs/assets/figures/fig02_iran_active_faults_gem.png
+Iran Instrumental Seismicity & GR b-value,10.5066/F7MS3QZH,Exact numerical reproduction,completed_visually_verified,docs/assets/figures/fig05_iran_seismicity_usgs.png
+Iran Focal Mechanisms (Mw >= 5.5),10.1016/j.pepi.2012.04.002,Independent scientific reanalysis,completed_visually_verified,docs/assets/figures/fig08_iran_focal_mechanisms.png
+Sarpol-e Zahab 2017 Mw 7.3 Aftershocks & Section,10.5066/F7MS3QZH,Independent scientific reanalysis,completed_visually_verified,docs/assets/figures/fig09_sarpol_e_zahab_2017.png
+UNR MIDAS Eurasia-Fixed GNSS & Euler Pole,10.1002/2015JB012552,Independent scientific reanalysis,completed_visually_verified,docs/assets/figures/fig06_iran_gnss_velocities_unr.png
+Horizontal Crustal Strain-Rate Tensor,10.1002/2015JB012552,Independent scientific reanalysis,completed_visually_verified,docs/assets/figures/fig07_iran_strain_rate_tensor.png
+Zagros 3D Terrain & Draped Active Faults,10.1029/2019EA000658,Cartographic adaptation,completed_visually_verified,docs/assets/figures/fig04_zagros_3d_terrain_faults.png
+Makran Free-Air Gravity & Subduction Profile,10.1029/2019EA000658,Independent scientific reanalysis,completed_visually_verified,docs/assets/figures/fig10_gravity_makran_profile.png
+Central Alborz 15s Slope Geomorphology,10.1029/2019EA000658,Cartographic adaptation,completed_visually_verified,docs/assets/figures/fig12_alborz_slope_geomorphology.png
+Iran Historical Atlas (Cliopatria v1.1),10.5281/zenodo.13907346,Exact numerical reproduction,completed_visually_verified,docs/assets/figures/hist_achaemenid_500bce.png
+Khorrami et al. (2019) National Campaign+CGPS,10.1093/gji/ggz045,Blocked by journal table extraction,planned_phase3_expansion,
+Elliott et al. (2024) Iran InSAR-GNSS Velocity Field,10.1029/2024GL108440,Pending open grid verification,planned_phase6,
+Iran SKS Seismic Anisotropy Map,10.1016/j.epsl.2009.07.003,Blocked by Montpellier portal timeout,planned_phase5,
+Iran Upper-Mantle Tomography Slices,10.1093/gji/ggv504,Pending IRIS EMC NetCDF ingestion,planned_phase5,
