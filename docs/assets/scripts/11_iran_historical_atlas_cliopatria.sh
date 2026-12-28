@@ -146,11 +146,11 @@ EOF
   "$FA" place "دریای سیاه" --lon 34.5 --lat 43.2 --font "Estedad Bold 7.6" --color "#1e4e79" --halo-color "#e6f2fa" --halo-width 1.5 --gmt "$GMT"
   "$FA" place "دریای سرخ" --lon 37.8 --lat 23.0 --angle -55 --font "Estedad Bold 7.2" --color "#1e4e79" --halo-color "#e6f2fa" --halo-width 1.5 --gmt "$GMT"
 
-  # Ultra-compact Pure-Persian Legend in bottom-center Arabian desert (leaves Egypt & Red Sea completely unobstructed!)
+  # Legend placed cleanly OUTSIDE bottom-left below frame so 100% of Persis, Persepolis, Susa, Egypt & Persian Gulf are unobstructed!
   "$FA" legend --spec legend_ach.json --title "راهنمای نقشه" \
-    --font "Vazirmatn Regular 5.8" --title-font "Estedad Bold 6.8" \
-    --bg "#fffdf7eb" --border "#78716c" \
-    --place --anchor BC --justify BC --offset 0c/0.20c --gmt "$GMT"
+    --font "Vazirmatn Regular 6.4" --title-font "Estedad Bold 7.4" \
+    --bg "#fffdf7" --border "#78716c" \
+    --place --anchor BC --outside --justify TC --offset 0c/0.65c --gmt "$GMT"
 "$GMT" end
 echo "Generated museum-grade ${OUT}/hist_achaemenid_500bce.png"
 
