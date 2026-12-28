@@ -1,19 +1,22 @@
 #!/usr/bin/env bash
 # Automatically build, stage, and push:
-#   1) Updated GMT PR branch (feat/persian-vector-text -> mohseniaref/gmt, auto-updating the open GitHub PR)
+#   1) Updated GMT PR branch (feat/persian-vector-text -> mohseniaref/gmt)
 #   2) Live MkDocs Material website (gh-pages -> https://mohseniaref.github.io/gmt/)
 #   3) Optional dedicated GMT-Farsi repo (--gmt-farsi-repo -> mohseniaref/GMT-Farsi)
-#
-# Reuses a persistent user ssh-agent (~/.ssh/gmt_ssh_agent.env) so once unlocked in your
-# terminal once, subsequent runs push automatically without asking for the passphrase again.
 
 set -euo pipefail
 
-KEY="${HOME}/.ssh/id_ed25519_github"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO="${GMT_FARSI_REPO:-$(cd "${SCRIPT_DIR}/.." && pwd)}"
+GMT_REPO="${GMT_CORE_REPO:-$(cd "${REPO}/../../Software/gmt" 2>/dev/null && pwd || echo "${HOME}/src/gmt")}"
+KEY="${SSH_KEY_PATH:-${HOME}/.ssh/id_ed25519_github}"
 AGENT_ENV="${HOME}/.ssh/gmt_ssh_agent.env"
-REPO="/raid2-gpu2/maref/Thesis_final_project/GMT-Farsi"
-GMT_REPO="/raid2-gpu2/maref/Software/gmt"
-MKDOCS="/home/student/maref/.local/venvs/gmt-farsi-docs/bin/mkdocs"
+
+if command -v mkdocs >/dev/null 2>&1; then
+  MKDOCS="mkdocs"
+else
+  MKDOCS="${MKDOCS_BIN:-${HOME}/.local/venvs/gmt-farsi-docs/bin/mkdocs}"
+fi
 
 ensure_ssh_agent() {
   if [ -n "${SSH_AUTH_SOCK:-}" ] && ssh-add -l >/dev/null 2>&1; then
@@ -60,7 +63,7 @@ if [ "${MODE}" = "--gmt-farsi-repo" ]; then
 else
   rebuild_and_stage_pages
   echo "=== Syncing & pushing GMT PR branch (feat/persian-vector-text) -> auto-updates open GitHub PR ==="
-  git -C "${GMT_REPO}" pull --rebase origin feat/persian-vector-text
+  git -C "${GMT_REPO}" pull --rebase --autostash origin feat/persian-vector-text
   git -C "${GMT_REPO}" push origin feat/persian-vector-text
   echo "=== Pushing live website (gh-pages) -> https://mohseniaref.github.io/gmt/ ==="
   git -C "${GMT_REPO}" push -u origin gh-pages --force

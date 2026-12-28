@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "generated_utc": "2026-12-28T00:03:03Z",
-  "data_root": "/raid2-gpu2/maref/GMT-Farsi-Data",
+  "data_root": "$GMT_FARSI_DATA_DIR",
   "datasets": [
     {
       "id": "gem_global_active_faults",
@@ -28,7 +28,7 @@
         "tectonics/fault-symbols.md",
         "tectonics/zagros-3d-faults.md"
       ],
-      "local_path": "/raid2-gpu2/maref/GMT-Farsi-Data/gem_faults/gem_active_faults.geojson",
+      "local_path": "$GMT_FARSI_DATA_DIR/gem_faults/gem_active_faults.geojson",
       "download_status": "verified",
       "status_note": "downloaded (12,302,802 bytes)",
       "checked_utc": "2026-12-28T00:02:10Z",
@@ -59,7 +59,7 @@
         "geodynamics/plate-motion-arabia-eurasia.md",
         "tectonics/iran-active-faults.md"
       ],
-      "local_path": "/raid2-gpu2/maref/GMT-Farsi-Data/gem_faults/PB2002_boundaries.json",
+      "local_path": "$GMT_FARSI_DATA_DIR/gem_faults/PB2002_boundaries.json",
       "download_status": "verified",
       "status_note": "downloaded (226,378 bytes)",
       "checked_utc": "2026-12-28T00:02:10Z",
@@ -90,7 +90,7 @@
         "seismology/iran-seismicity.md",
         "seismology/sarpol-e-zahab-2017.md"
       ],
-      "local_path": "/raid2-gpu2/maref/GMT-Farsi-Data/earthquakes/usgs_iran_m4_1970_2026.csv",
+      "local_path": "$GMT_FARSI_DATA_DIR/earthquakes/usgs_iran_m4_1970_2026.csv",
       "download_status": "verified",
       "status_note": "downloaded (1,534,874 bytes)",
       "checked_utc": "2026-12-28T00:02:23Z",
@@ -120,7 +120,7 @@
       "related_tutorials": [
         "seismology/sarpol-e-zahab-2017.md"
       ],
-      "local_path": "/raid2-gpu2/maref/GMT-Farsi-Data/earthquakes/usgs_sarpol_2017_sequence.csv",
+      "local_path": "$GMT_FARSI_DATA_DIR/earthquakes/usgs_sarpol_2017_sequence.csv",
       "download_status": "verified",
       "status_note": "downloaded (36,498 bytes)",
       "checked_utc": "2026-12-28T00:02:24Z",
@@ -151,7 +151,7 @@
         "seismology/iran-focal-mechanisms.md",
         "seismology/sarpol-e-zahab-2017.md"
       ],
-      "local_path": "/raid2-gpu2/maref/GMT-Farsi-Data/earthquakes/gcmt_jan76_2020.ndk",
+      "local_path": "$GMT_FARSI_DATA_DIR/earthquakes/gcmt_jan76_2020.ndk",
       "download_status": "failed",
       "status_note": "FAILED: HTTP Error 404: Not Found",
       "checked_utc": "2026-12-28T00:02:44Z",
@@ -181,7 +181,7 @@
       "related_tutorials": [
         "seismology/iran-focal-mechanisms.md"
       ],
-      "local_path": "/raid2-gpu2/maref/GMT-Farsi-Data/earthquakes/gcmt_qcmt.ndk",
+      "local_path": "$GMT_FARSI_DATA_DIR/earthquakes/gcmt_qcmt.ndk",
       "download_status": "verified",
       "status_note": "downloaded (197,235 bytes)",
       "checked_utc": "2026-12-28T00:02:46Z",
@@ -213,7 +213,7 @@
         "geodesy/strain-rate-tensor.md",
         "geodesy/euler-pole-plate-motion.md"
       ],
-      "local_path": "/raid2-gpu2/maref/GMT-Farsi-Data/gnss/unr_midas_EU.txt",
+      "local_path": "$GMT_FARSI_DATA_DIR/gnss/unr_midas_EU.txt",
       "download_status": "verified",
       "status_note": "downloaded (1,888,416 bytes)",
       "checked_utc": "2026-12-28T00:02:50Z",
@@ -243,7 +243,7 @@
       "related_tutorials": [
         "geodesy/iran-gnss-velocities.md"
       ],
-      "local_path": "/raid2-gpu2/maref/GMT-Farsi-Data/gnss/unr_llh.out",
+      "local_path": "$GMT_FARSI_DATA_DIR/gnss/unr_llh.out",
       "download_status": "verified",
       "status_note": "downloaded (1,043,609 bytes)",
       "checked_utc": "2026-12-28T00:02:51Z",
@@ -275,7 +275,7 @@
         "historical/sasanian-empire.md",
         "historical/iran-historical-timeline.md"
       ],
-      "local_path": "/raid2-gpu2/maref/GMT-Farsi-Data/historical/cliopatria.geojson",
+      "local_path": "$GMT_FARSI_DATA_DIR/historical/cliopatria.geojson",
       "download_status": "failed",
       "status_note": "FAILED: HTTP Error 404: Not Found",
       "checked_utc": "2026-12-28T00:03:03Z",

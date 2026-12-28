@@ -47,8 +47,9 @@ gmt plot concealed.xy -W1.5p,#64748b,2p_3p
     # Explicitly demonstrates vertex ordering & hanging-wall teeth verification (-Sf+l+t vs reversed line).
     set -euo pipefail
     
-    GMT="${GMT_BIN:-/raid-manaslu/maref/Software/gmt/bin/gmt}"
-    REPO="/raid2-gpu2/maref/Thesis_final_project/GMT-Farsi"
+    GMT="${GMT_BIN:-gmt}"
+    SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO="${GMT_FARSI_REPO:-$(cd "${SCRIPT_DIR}/../.." && pwd)}"
     FA="${REPO}/scripts/gmt_persian.py"
     OUT="${REPO}/docs/assets/figures"
     mkdir -p "$OUT"

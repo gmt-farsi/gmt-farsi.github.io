@@ -46,9 +46,10 @@ gmt velo west_asia_unr_midas_eu.velo -Se0.075c/0.95/0 \
     # Example 06: Continuous GNSS Velocity Field (UNR MIDAS Eurasia-Fixed) & Arabia-Eurasia Euler Pole
     set -euo pipefail
     
-    GMT="${GMT_BIN:-/raid-manaslu/maref/Software/gmt/bin/gmt}"
-    REPO="/raid2-gpu2/maref/Thesis_final_project/GMT-Farsi"
-    PROC="/raid2-gpu2/maref/GMT-Farsi-Data/processed"
+    GMT="${GMT_BIN:-gmt}"
+    SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO="${GMT_FARSI_REPO:-$(cd "${SCRIPT_DIR}/../.." && pwd)}"
+    PROC="${GMT_FARSI_DATA_DIR:-${HOME}/GMT-Farsi-Data}/processed"
     FA="${REPO}/scripts/gmt_persian.py"
     OUT="${REPO}/docs/assets/figures"
     mkdir -p "$OUT"

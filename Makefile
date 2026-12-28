@@ -1,8 +1,8 @@
 .PHONY: setup download-data validate-data figures test docs publish serve clean
 
-PYTHON ?= /raid-manaslu/maref/Software/anaconda3/envs/sp/bin/python
-MKDOCS ?= /home/student/maref/.local/venvs/gmt-farsi-docs/bin/mkdocs
-GMT_BIN ?= /raid-manaslu/maref/Software/gmt/bin/gmt
+PYTHON ?= python3
+MKDOCS ?= mkdocs
+GMT_BIN ?= gmt
 
 setup:
 	@echo "GMT version: $$($(GMT_BIN) --version)"
@@ -13,7 +13,8 @@ download-data:
 	$(PYTHON) data_acquisition/fetch_core_datasets.py
 
 validate-data:
-	$(PYTHON) data_processing/normalize_all_datasets.py
+	$(PYTHON) data_processing/normalize_core_datasets.py
+	$(PYTHON) data_processing/compute_gnss_strain_and_euler.py
 
 figures:
 	bash scripts/run_all_examples.sh

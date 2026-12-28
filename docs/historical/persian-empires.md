@@ -51,9 +51,10 @@
     # uncertainty frontiers, historical capitals, terrain, and scholarly provenance.
     set -euo pipefail
     
-    GMT="${GMT_BIN:-/raid-manaslu/maref/Software/gmt/bin/gmt}"
-    REPO="/raid2-gpu2/maref/Thesis_final_project/GMT-Farsi"
-    PROC="/raid2-gpu2/maref/GMT-Farsi-Data/processed/historical"
+    GMT="${GMT_BIN:-gmt}"
+    SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO="${GMT_FARSI_REPO:-$(cd "${SCRIPT_DIR}/../.." && pwd)}"
+    PROC="${GMT_FARSI_DATA_DIR:-${HOME}/GMT-Farsi-Data}/processed/historical"
     FA="${REPO}/scripts/gmt_persian.py"
     OUT="${REPO}/docs/assets/figures"
     mkdir -p "$OUT"

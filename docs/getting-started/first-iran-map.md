@@ -73,13 +73,13 @@ FA="scripts/gmt_persian.py"
     # End-to-end validation of GMT 6.8.0 + Pango/HarfBuzz/Cairo Persian vector cartography
     set -euo pipefail
     
-    source /raid2-gpu2/maref/Thesis_final_project/gmt-persian/activate_gmt_persian.sh
-    OUTDIR="/raid2-gpu2/maref/Thesis_final_project/gmt-persian/examples"
+    source $GMT_FARSI_REPO/activate_gmt_persian.sh
+    OUTDIR="$GMT_FARSI_REPO/examples"
     mkdir -p "$OUTDIR"
     cd "$OUTDIR"
     
     GMT="$GMT_BIN"
-    FA="/raid2-gpu2/maref/Thesis_final_project/gmt-persian/scripts/gmt_persian.py"
+    FA="$GMT_FARSI_REPO/scripts/gmt_persian.py"
     
     # 1) Render a publication-quality Persian Topographic Map of Iran (PNG + Vector PDF)
     cat > cities_iran.txt <<'EOF'

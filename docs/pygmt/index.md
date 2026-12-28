@@ -16,7 +16,7 @@ import pandas as pd
 import pygmt
 
 FA = Path("scripts/gmt_persian.py")
-PROC = Path("/raid2-gpu2/maref/GMT-Farsi-Data/processed")
+PROC = Path("$GMT_FARSI_DATA_DIR/processed")
 
 def make_eps(text, out_eps, font="Vazirmatn Bold 11", color="#0f172a", halo=None):
     cmd = ["/usr/bin/python3", str(FA), "render", text, "-o", str(out_eps), "--font", font, "--color", color]
@@ -74,8 +74,8 @@ fig.savefig("fig13_pygmt_nw_iran.png", dpi=300)
     """
     Example 13: PyGMT + GMT 6.8.0 Persian-Labeled Regional Relief & Seismicity Map of NW Iran.
     Run with:
-      GMT_LIBRARY_PATH=/raid-manaslu/maref/Software/gmt/lib \
-      /raid-manaslu/maref/Software/anaconda3/envs/sp/bin/python \
+      GMT_LIBRARY_PATH=$GMT_HOME/lib \
+      python3 \
       examples/cartography/13_pygmt_nw_iran.py
     """
     
@@ -89,8 +89,8 @@ fig.savefig("fig13_pygmt_nw_iran.png", dpi=300)
     import pandas as pd
     import pygmt
     
-    REPO = Path("/raid2-gpu2/maref/Thesis_final_project/GMT-Farsi")
-    PROC = Path(os.environ.get("GMT_FARSI_DATA", "/raid2-gpu2/maref/GMT-Farsi-Data")) / "processed"
+    REPO = Path("$GMT_FARSI_REPO")
+    PROC = Path(os.environ.get("GMT_FARSI_DATA", "$GMT_FARSI_DATA_DIR")) / "processed"
     FA = REPO / "scripts" / "gmt_persian.py"
     OUT = REPO / "docs" / "assets" / "figures" / "fig13_pygmt_nw_iran.png"
     

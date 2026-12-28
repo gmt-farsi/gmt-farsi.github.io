@@ -2,11 +2,11 @@
 # Reproducibly regenerate all validated GMT-Farsi figures from real external datasets.
 set -euo pipefail
 
-REPO="/raid2-gpu2/maref/Thesis_final_project/GMT-Farsi"
-export GMT_BIN="${GMT_BIN:-/raid-manaslu/maref/Software/gmt/bin/gmt}"
-export GMT_LIBRARY_PATH="/raid-manaslu/maref/Software/gmt/lib"
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO="$(cd "${SCRIPT_DIR}/.." && pwd)"
+export GMT_BIN="${GMT_BIN:-gmt}"
 export GS_FONTPATH="${HOME}/.local/share/fonts/persian"
-PY="/raid-manaslu/maref/Software/anaconda3/envs/sp/bin/python"
+PY="${PYTHON_BIN:-python3}"
 
 echo "=== Executing all validated GMT-Farsi example scripts ==="
 bash "${REPO}/examples/faults/02_iran_active_faults_gem.sh"

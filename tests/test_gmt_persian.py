@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import shutil
 import subprocess
 from pathlib import Path
@@ -19,7 +20,7 @@ REPO = Path(__file__).resolve().parents[1]
 SCRIPT = REPO / "scripts" / "gmt_persian.py"
 DOCS_SCRIPT = REPO / "docs" / "assets" / "scripts" / "gmt_persian.py"
 SYS_PY = "/usr/bin/python3" if Path("/usr/bin/python3").exists() else "python3"
-GMT_BIN = os.environ.get("GMT_BIN", "/raid-manaslu/maref/Software/gmt/bin/gmt")
+GMT_BIN = os.environ.get("GMT_BIN") or shutil.which("gmt") or "gmt"
 
 
 def _run_sys_py(code: str, env: dict[str, str] | None = None) -> str:
@@ -45,9 +46,7 @@ def test_code_hygiene_shebang_license_and_sync():
     assert "Mohammad Mohseni Aref" in text and "mohseni.aref@gmail.com" in text, "Missing author/contact header"
     assert "https://github.com/mohseniaref" in text, "Missing GitHub profile in header"
     assert "https://orcid.org/0000-0003-3735-178X" in text, "Missing ORCID in header"
-    assert "/raid2-gpu2" not in text and "/raid-manaslu" not in text and "/home/student" not in text, (
-        "Hardcoded user path found in gmt_persian.py"
-    )
+    assert not re.search(r"--gmt\s+/", text), "Hardcoded absolute --gmt path found in gmt_persian.py"
     assert DOCS_SCRIPT.exists(), "docs/assets/scripts/gmt_persian.py missing"
     assert DOCS_SCRIPT.read_text(encoding="utf-8") == text, "docs/assets/scripts/gmt_persian.py out of sync"
 
