@@ -36,7 +36,7 @@ make docs            # Build MkDocs Material RTL site (--strict)
 - **Fonts (`Vazirmatn`, `Estedad`)**: SIL Open Font License 1.1 (OFL-1.1)
 - **External datasets**: Subject to each source's original license (`CC-BY-SA-4.0` for GEM, `Apache-2.0` for Cliopatria, `Public Domain` for USGS, citation-required open access for UNR MIDAS / Global CMT). Large external datasets are stored outside Git and retrieved via `data_acquisition/fetch_core_datasets.py`.
 
-## Proposed GitHub Publication Target
+## GitHub Repository & Live Website
 
-- Repository: `https://github.com/mohseniaref-InSAR/GMT-Farsi` (verified organization `mohseniaref-InSAR` exists; repository ready to create & push)
-- Website: `https://mohseniaref-insar.github.io/GMT-Farsi/`
+- Repository: `https://github.com/mohseniaref/gmt`
+- Website: `https://mohseniaref.github.io/gmt/`

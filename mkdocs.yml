@@ -1,10 +1,9 @@
 site_name: "GMT-Farsi — جی‌ام‌تی فارسی"
 site_description: "پلتفرم متن‌باز نقشه‌نگاری علمی فارسی با GMT 6 و PyGMT، اطلس دیجیتال علوم زمین ایران و غرب آسیا و اطلس تاریخی ایران"
 site_author: "Mohammad Mohseni Aref & GMT-Farsi Contributors"
-site_url: "https://mohseniaref-insar.github.io/GMT-Farsi/"
-repo_name: "mohseniaref-InSAR/GMT-Farsi"
-repo_url: "https://github.com/mohseniaref-InSAR/GMT-Farsi"
-edit_uri: "edit/main/docs/"
+site_url: "https://mohseniaref.github.io/gmt/"
+repo_name: "mohseniaref/gmt"
+repo_url: "https://github.com/mohseniaref/gmt"
 
 copyright: "GMT-Farsi یک پروژه مستقل و جامعه‌محور است و وابستگی رسمی به تیم اصلی GMT ندارد. کدها با مجوز MIT، مستندات CC-BY-4.0 و داده‌ها تابع مجوز منبع اصلی خود هستند."
 

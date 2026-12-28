@@ -2,7 +2,7 @@
 # Automatically build, stage, and push:
 #   1) Updated GMT PR branch (feat/persian-vector-text -> mohseniaref/gmt, auto-updating the open GitHub PR)
 #   2) Live MkDocs Material website (gh-pages -> https://mohseniaref.github.io/gmt/)
-#   3) Optional dedicated GMT-Farsi repo (--gmt-farsi-repo -> mohseniaref-InSAR/GMT-Farsi)
+#   3) Optional dedicated GMT-Farsi repo (--gmt-farsi-repo -> mohseniaref/GMT-Farsi)
 #
 # Reuses a persistent user ssh-agent (~/.ssh/gmt_ssh_agent.env) so once unlocked in your
 # terminal once, subsequent runs push automatically without asking for the passphrase again.
@@ -54,9 +54,9 @@ ensure_ssh_agent
 MODE="${1:---update-pr-and-pages}"
 
 if [ "${MODE}" = "--gmt-farsi-repo" ]; then
-  echo "=== Pushing GMT-Farsi main branch to git@github.com:mohseniaref-InSAR/GMT-Farsi.git ==="
+  echo "=== Pushing GMT-Farsi main branch to git@github.com:mohseniaref/GMT-Farsi.git ==="
   git -C "${REPO}" push -u origin main
-  echo "Live URL (once GitHub Actions Pages is enabled): https://mohseniaref-insar.github.io/GMT-Farsi/"
+  echo "Live URL: https://mohseniaref.github.io/gmt/"
 else
   rebuild_and_stage_pages
   echo "=== Syncing & pushing GMT PR branch (feat/persian-vector-text) -> auto-updates open GitHub PR ==="
