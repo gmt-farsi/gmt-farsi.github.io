@@ -342,7 +342,7 @@ def render_legend_eps(
         lay = _configure_layout(sctx, lbl, font, align="right", rtl=True)
         _, log = lay.get_extents()
         lw = log.width / Pango.SCALE
-        lh = max(12.0, log.height / Pango.SCALE)
+        lh = max(8.5, log.height / Pango.SCALE)
         max_label_w = max(max_label_w, lw)
         row_metrics.append((it, lbl, lw, lh))
 
@@ -549,6 +549,9 @@ def main() -> int:
     p_leg.add_argument("--title-font", default="Vazirmatn Bold 10")
     p_leg.add_argument("--bg", default="#fffffff0")
     p_leg.add_argument("--border", default="#334155")
+    p_leg.add_argument("--pad", type=float, default=8.0)
+    p_leg.add_argument("--row-gap", type=float, default=5.0)
+    p_leg.add_argument("--swatch-w", type=float, default=20.0)
     p_leg.add_argument("--farsi-digits", action="store_true")
     p_leg.add_argument("-o", "--output", default=None, help="Output .eps path (temp if placing)")
     p_leg.add_argument("--place", action="store_true", help="Directly place onto active GMT session")
@@ -630,7 +633,8 @@ def main() -> int:
                 eps = Path(tmp) / "legend.eps"
                 w, _ = render_legend_eps(
                     items, eps, title=args.title, font=args.font, title_font=args.title_font,
-                    bg=args.bg, border=args.border, farsi_digits=args.farsi_digits,
+                    bg=args.bg, border=args.border, pad=args.pad, row_gap=args.row_gap,
+                    swatch_w=args.swatch_w, farsi_digits=args.farsi_digits,
                 )
                 place_eps_in_gmt(
                     eps, w, gmt_bin=args.gmt, anchor=args.anchor, outside=args.outside,
@@ -640,11 +644,12 @@ def main() -> int:
             out = args.output or "legend.eps"
             w, h = render_legend_eps(
                 items, out, title=args.title, font=args.font, title_font=args.title_font,
-                bg=args.bg, border=args.border, farsi_digits=args.farsi_digits,
+                bg=args.bg, border=args.border, pad=args.pad, row_gap=args.row_gap,
+                swatch_w=args.swatch_w, farsi_digits=args.farsi_digits,
             )
             if args.place:
                 place_eps_in_gmt(
-                    out, w, gmt_bin=args.gmt, anchor=args.anchor,
+                    out, w, gmt_bin=args.gmt, anchor=args.anchor, outside=args.outside,
                     justify=args.justify, offset=args.offset,
                 )
             else:
