@@ -554,6 +554,7 @@ def main() -> int:
     p_leg.add_argument("--place", action="store_true", help="Directly place onto active GMT session")
     p_leg.add_argument("--gmt", default=os.environ.get("GMT_BIN", "gmt"))
     p_leg.add_argument("--anchor", default="BL")
+    p_leg.add_argument("--outside", action="store_true")
     p_leg.add_argument("--justify", default="BL")
     p_leg.add_argument("--offset", default="0.25c/0.25c")
 
@@ -632,7 +633,7 @@ def main() -> int:
                     bg=args.bg, border=args.border, farsi_digits=args.farsi_digits,
                 )
                 place_eps_in_gmt(
-                    eps, w, gmt_bin=args.gmt, anchor=args.anchor,
+                    eps, w, gmt_bin=args.gmt, anchor=args.anchor, outside=args.outside,
                     justify=args.justify, offset=args.offset,
                 )
         else:

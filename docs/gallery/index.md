@@ -57,6 +57,30 @@
     <div class="atlas-card-body"><span class="atlas-badge">PyGMT v0.16</span><h3><a href="../pygmt/">شکل ۱۳: شمال‌غرب ایران با PyGMT</a></h3><p>گسل شمال تبریز + ۳۰۳ زمین‌لرزه USGS در پایتون.</p></div>
   </div>
   <div class="atlas-card">
+    <a href="advanced-iran-atlas/"><img src="../assets/figures/fig14_tehran_azimuthal_equidistant.png" alt="هم‌فاصله لرزه‌ای تهران"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">لرزه‌شناسی • -JE</span><h3><a href="advanced-iran-atlas/">شکل ۱۴: نقشه هم‌فاصله لرزه‌ای تهران</a></h3><p>دایره‌های ۳۰°، ۶۰° و ۹۰° + مرز صفحات جهانی.</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="advanced-iran-atlas/"><img src="../assets/figures/fig15_damavand_3d_perspective.png" alt="نمای سه‌بعدی دماوند"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">سه‌بعدی • 15s</span><h3><a href="advanced-iran-atlas/">شکل ۱۵: نمای سه‌بعدی البرز و دماوند</a></h3><p>توپوگرافی ۱۵ ثانیه قوسی دماوند و دریای خزر.</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="advanced-iran-atlas/"><img src="../assets/figures/fig16_iran_hypsometry_histogram.png" alt="هیپسومتری ایران"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">آمار • histogram</span><h3><a href="advanced-iran-atlas/">شکل ۱۶: هیپسومتری فلات ایران</a></h3><p>نقشه ارتفاعی + هیستوگرام فلات مرتفع ایران.</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="advanced-iran-atlas/"><img src="../assets/figures/fig17_iran_swath_profile.png" alt="نیمرخ نواری ایران"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">ژئومورفولوژی • Swath</span><h3><a href="advanced-iran-atlas/">شکل ۱۷: نیمرخ نواری خلیج فارس تا خزر</a></h3><p>میانگین، ±۱ سیگما و پوش کمینه–بیشینه (۱۲۰km).</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="advanced-iran-atlas/"><img src="../assets/figures/fig18_iran_orthographic_globe.png" alt="نمای کروی ایران"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">کروی • -JG</span><h3><a href="advanced-iran-atlas/">شکل ۱۸: جایگاه ایران در آلپ–هیمالیا</a></h3><p>نمای کروی زمین و برخورد صفحات تکتونیکی.</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="advanced-iran-atlas/"><img src="../assets/figures/fig19_urmia_basin_inset.png" alt="حوضه دریاچه ارومیه با inset"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">نقشه‌نگاری • inset</span><h3><a href="advanced-iran-atlas/">شکل ۱۹: دریاچه ارومیه، سبلان و سهند</a></h3><p>مدل ۱۵ ثانیه قوسی + نقشه راهنمای ایران.</p></div>
+  </div>
+  <div class="atlas-card">
     <a href="../historical/persian-empires/"><img src="../assets/figures/hist_achaemenid_500bce.png" alt="هخامنشیان ۵۰۰ پ.م"></a>
     <div class="atlas-card-body"><span class="atlas-badge">تاریخ • Cliopatria</span><h3><a href="../historical/persian-empires/">تاریخی ۱: هخامنشیان (۵۰۰ پ.م.)</a></h3><p>مرزهای تقریبی خط‌چین + تخت جمشید.</p></div>
   </div>
