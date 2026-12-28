@@ -23,6 +23,12 @@ if [ "${1:-}" = "--update-gmt-pages" ]; then
   echo "=== Deploying built MkDocs Material site/ to mohseniaref/gmt gh-pages ==="
   git -C "${GMT_REPO}" push -u origin gh-pages --force
   echo "Live in ~30-60s at: https://mohseniaref.github.io/gmt/"
+elif [ "${1:-}" = "--update-pr-and-pages" ]; then
+  echo "=== Pushing updated PR branch feat/persian-vector-text to mohseniaref/gmt ==="
+  git -C "${GMT_REPO}" push origin feat/persian-vector-text
+  echo "=== Deploying built MkDocs Material site/ to mohseniaref/gmt gh-pages ==="
+  git -C "${GMT_REPO}" push -u origin gh-pages --force
+  echo "PR branch updated and site live in ~30-60s at: https://mohseniaref.github.io/gmt/"
 else
   echo "=== Pushing GMT-Farsi main branch to git@github.com:mohseniaref-InSAR/GMT-Farsi.git ==="
   git -C "${REPO}" push -u origin main
