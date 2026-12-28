@@ -42,7 +42,11 @@ def test_code_hygiene_shebang_license_and_sync():
     assert lines[0] == "#!/usr/bin/env python3", f"Unexpected shebang: {lines[0]!r}"
     assert "GNU Lesser General Public License" in text, "Missing LGPL header"
     assert "Copyright (c) 1991-2026 by the GMT Team" in text, "Missing GMT copyright header"
-    assert "/raid2-gpu2" not in text and "maref" not in text, "Hardcoded user path found in gmt_persian.py"
+    assert "Mohammad Mohseni Aref" in text and "mohseni.aref@gmail.com" in text, "Missing author/contact header"
+    assert "https://github.com/mohseniaref" in text, "Missing GitHub profile in header"
+    assert "/raid2-gpu2" not in text and "/raid-manaslu" not in text and "/home/student" not in text, (
+        "Hardcoded user path found in gmt_persian.py"
+    )
     assert DOCS_SCRIPT.exists(), "docs/assets/scripts/gmt_persian.py missing"
     assert DOCS_SCRIPT.read_text(encoding="utf-8") == text, "docs/assets/scripts/gmt_persian.py out of sync"
 
