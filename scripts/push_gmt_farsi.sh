@@ -59,7 +59,8 @@ if [ "${MODE}" = "--gmt-farsi-repo" ]; then
   echo "Live URL (once GitHub Actions Pages is enabled): https://mohseniaref-insar.github.io/GMT-Farsi/"
 else
   rebuild_and_stage_pages
-  echo "=== Pushing GMT PR branch (feat/persian-vector-text) -> auto-updates open GitHub PR ==="
+  echo "=== Syncing & pushing GMT PR branch (feat/persian-vector-text) -> auto-updates open GitHub PR ==="
+  git -C "${GMT_REPO}" pull --rebase origin feat/persian-vector-text
   git -C "${GMT_REPO}" push origin feat/persian-vector-text
   echo "=== Pushing live website (gh-pages) -> https://mohseniaref.github.io/gmt/ ==="
   git -C "${GMT_REPO}" push -u origin gh-pages --force
