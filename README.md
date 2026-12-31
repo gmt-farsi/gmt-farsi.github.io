@@ -38,5 +38,6 @@ make docs            # Build MkDocs Material RTL site (--strict)
 
 ## GitHub Repository & Live Website
 
-- Repository: `https://github.com/mohseniaref/gmt`
-- Website: `https://mohseniaref.github.io/gmt/`
+- Organization: `https://github.com/gmt-farsi`
+- Repository: `https://github.com/gmt-farsi/gmt-farsi.github.io`
+- Website: `https://gmt-farsi.github.io/`

@@ -1,8 +1,7 @@
 #!/usr/bin/env bash
-# Automatically build, stage, and push:
-#   1) Updated GMT PR branch (feat/persian-vector-text -> mohseniaref/gmt)
-#   2) Live MkDocs Material website (gh-pages -> https://mohseniaref.github.io/gmt/)
-#   3) Optional dedicated GMT-Farsi repo (--gmt-farsi-repo -> mohseniaref/GMT-Farsi)
+# Build, validate, and publish GMT-Farsi to:
+#   1) https://gmt-farsi.github.io/ (repo: gmt-farsi/gmt-farsi.github.io — pushes both 'main' and 'gh-pages')
+#   2) Optional: --update-pr-and-pages also syncs mohseniaref/gmt (feat/persian-vector-text & mirror gh-pages)
 
 set -euo pipefail
 
@@ -36,37 +35,50 @@ ensure_ssh_agent() {
   ssh-add "${KEY}"
 }
 
-rebuild_and_stage_pages() {
+build_site() {
   echo "=== Building MkDocs Material site (--strict) ==="
   (cd "${REPO}" && NO_MKDOCS_2_WARNING=1 "${MKDOCS}" build --strict)
+}
 
-  WT="/tmp/gmt_gh_pages_stage_$$"
-  trap 'git -C "${GMT_REPO}" worktree remove --force "${WT}" 2>/dev/null || rm -rf "${WT}"' RETURN
-  git -C "${GMT_REPO}" worktree add "${WT}" gh-pages >/dev/null
-  find "${WT}" -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
-  cp -r "${REPO}/site/." "${WT}/"
-  find "${WT}" -name '__pycache__' -o -name '*.pyc' | xargs -r rm -rf
-  touch "${WT}/.nojekyll"
-  git -C "${WT}" add -A
-  if ! git -C "${WT}" diff --cached --quiet; then
-    git -C "${WT}" commit -m "Auto-deploy updated GMT-Farsi site ($(date -u '+%Y-%m-%d %H:%M UTC'))"
-  fi
+push_static_to_branch() {
+  local target_repo="$1"
+  local remote_name="$2"
+  local branch_name="$3"
+  local wt="/tmp/gmt_farsi_pages_$$"
+  rm -rf "${wt}"
+  mkdir -p "${wt}"
+  cp -r "${REPO}/site/." "${wt}/"
+  find "${wt}" -name '__pycache__' -o -name '*.pyc' | xargs -r rm -rf
+  touch "${wt}/.nojekyll"
+  (
+    cd "${wt}"
+    git init -q -b "${branch_name}"
+    git config user.name "$(git -C "${REPO}" config user.name || echo 'Mohammad Mohseni Aref')"
+    git config user.email "$(git -C "${REPO}" config user.email || echo 'mohseni.aref@gmail.com')"
+    git add -A
+    git commit -q -m "Deploy GMT-Farsi static site ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+    local remote_url
+    remote_url="$(git -C "${target_repo}" remote get-url "${remote_name}")"
+    git push -f "${remote_url}" "${branch_name}:${branch_name}"
+  )
+  rm -rf "${wt}"
 }
 
 ensure_ssh_agent
+build_site
 
-MODE="${1:---update-pr-and-pages}"
+MODE="${1:---org-site}"
 
-if [ "${MODE}" = "--gmt-farsi-repo" ]; then
-  echo "=== Pushing GMT-Farsi main branch to git@github.com:mohseniaref/GMT-Farsi.git ==="
+if [ "${MODE}" = "--org-site" ]; then
+  echo "=== Pushing GMT-Farsi source (main) to git@github.com:gmt-farsi/gmt-farsi.github.io.git ==="
   git -C "${REPO}" push -u origin main
-  echo "Live URL: https://mohseniaref.github.io/gmt/"
-else
-  rebuild_and_stage_pages
-  echo "=== Syncing & pushing GMT PR branch (feat/persian-vector-text) -> auto-updates open GitHub PR ==="
+  echo "=== Pushing prebuilt static site (gh-pages) to git@github.com:gmt-farsi/gmt-farsi.github.io.git ==="
+  push_static_to_branch "${REPO}" "origin" "gh-pages"
+  echo "=== Done! Live at: https://gmt-farsi.github.io/ ==="
+elif [ "${MODE}" = "--update-pr-and-pages" ]; then
+  echo "=== Syncing & pushing GMT PR branch (feat/persian-vector-text) ==="
   git -C "${GMT_REPO}" pull --rebase --autostash origin feat/persian-vector-text
   git -C "${GMT_REPO}" push origin feat/persian-vector-text
-  echo "=== Pushing live website (gh-pages) -> https://mohseniaref.github.io/gmt/ ==="
-  git -C "${GMT_REPO}" push -u origin gh-pages --force
-  echo "=== Done! Both your open GMT PR and https://mohseniaref.github.io/gmt/ are updated. ==="
+  echo "=== Pushing mirror site to mohseniaref/gmt gh-pages ==="
+  push_static_to_branch "${GMT_REPO}" "origin" "gh-pages"
 fi

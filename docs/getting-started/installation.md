@@ -140,13 +140,11 @@ python -c "import pygmt; pygmt.show_versions()"
 تمامی داده‌های عددی باز (با بررسی اصالت SHA-256 و ثبت مجوز در `dataset_registry/dataset_registry.json`) بیرون از مخزن گیت ذخیره می‌شوند تا حجم مخزن سبک بماند. برای دریافت و پردازش خودکار آن‌ها:
 
 ```bash
-# دریافت اسکریپت‌های دریافت و پردازش داده از وب‌سایت رسمی پروژه (mohseniaref)
-mkdir -p $HOME/gmt-farsi-scripts && cd $HOME/gmt-farsi-scripts
-wget https://mohseniaref.github.io/gmt/assets/scripts/fetch_core_datasets.py
-wget https://mohseniaref.github.io/gmt/assets/scripts/normalize_core_datasets.py
-wget https://mohseniaref.github.io/gmt/assets/scripts/compute_gnss_strain_and_euler.py
+# کلون کردن مخزن رسمی آموزش‌ها، اسکریپت‌ها و خط‌لوله داده GMT-Farsi
+git clone https://github.com/gmt-farsi/gmt-farsi.github.io.git
+cd gmt-farsi.github.io
 
-# تعیین مسیر ذخیره داده‌های حجیم
+# تعیین مسیر ذخیره داده‌های حجیم (خارج از مخزن گیت)
 export GMT_FARSI_DATA_DIR="$HOME/GMT-Farsi-Data"
 
 # دریافت خودکار داده‌های باز:
@@ -155,11 +153,11 @@ export GMT_FARSI_DATA_DIR="$HOME/GMT-Farsi-Data"
 # 3) کاتالوگ زلزله‌ها و تانسور گشتاور USGS ComCat (Public Domain)
 # 4) میدان سرعت GNSS شبکه UNR MIDAS (مرجع اوراسیا ثابت)
 # 5) قلمروهای تاریخی Cliopatria v1.1 (Apache-2.0)
-python3 fetch_core_datasets.py
+python3 data_acquisition/fetch_core_datasets.py
 
 # پردازش داده‌ها (نرمال‌سازی گسل‌ها، محاسبه تانسور کرنش کروی و قطب اویلر)
-python3 normalize_core_datasets.py
-python3 compute_gnss_strain_and_euler.py
+python3 data_processing/normalize_core_datasets.py
+python3 data_processing/compute_gnss_strain_and_euler.py
 ```
 
 ---

@@ -7,8 +7,8 @@ authors:
     given-names: "Mohammad"
     email: "mohseni.aref@gmail.com"
     orcid: "https://orcid.org/0000-0003-3735-178X"
-repository-code: "https://github.com/mohseniaref/gmt"
-url: "https://mohseniaref.github.io/gmt/"
+repository-code: "https://github.com/gmt-farsi/gmt-farsi.github.io"
+url: "https://gmt-farsi.github.io/"
 license: MIT
 version: "0.1.0"
 date-released: "2026-12-28"
