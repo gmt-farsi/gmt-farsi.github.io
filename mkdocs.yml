@@ -5,7 +5,19 @@ site_url: "https://gmt-farsi.github.io/"
 repo_name: "gmt-farsi/gmt-farsi.github.io"
 repo_url: "https://github.com/gmt-farsi/gmt-farsi.github.io"
 
-copyright: "GMT-Farsi یک پروژه مستقل و جامعه‌محور است و وابستگی رسمی به تیم اصلی GMT ندارد. کدها با مجوز MIT، مستندات CC-BY-4.0 و داده‌ها تابع مجوز منبع اصلی خود هستند."
+copyright: "بنیان‌گذار و توسعه‌دهنده اصلی: محمد محسنی عارف (Mohammad Mohseni Aref) — GMT-Farsi یک پروژه مستقل و جامعه‌محور است. کدها با مجوز MIT، مستندات CC-BY-4.0 و داده‌ها تابع مجوز منبع اصلی خود هستند."
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/mohseniaref
+      name: Mohammad Mohseni Aref on GitHub
+    - icon: fontawesome/solid/globe
+      link: https://mohseniaref.github.io
+      name: وب‌سایت علمی محمد محسنی عارف
+    - icon: fontawesome/brands/orcid
+      link: https://orcid.org/0000-0003-3735-178X
+      name: ORCID Mohammad Mohseni Aref
 
 theme:
   name: material
@@ -81,6 +93,7 @@ nav:
       - اولین نقشه توپوگرافی ایران: getting-started/first-iran-map.md
   - آموزش و مرجع GMT:
       - نقشه راه آموزش‌های پایه و گالری رسمی: tutorials/index.md
+      - کارگاه گام‌به‌گام AGU 2024 (نسخه ایران): tutorials/agu24-workshop.md
       - مرجع دستورات کلیدی GMT 6: modules/index.md
       - آموزش PyGMT: pygmt/index.md
   - زمین‌ساخت و گسل‌ها:
@@ -107,6 +120,7 @@ nav:
   - گالری، داده‌ها و منابع:
       - گالری نقشه‌های اعتبارسنجی‌شده: gallery/index.md
       - نقشه‌های پیشرفته فارسی (مثال‌های ۱۴ تا ۱۹): gallery/advanced-iran-atlas.md
+      - اقتباس‌های ایرانی گالری GMT-China (۲۶ تا ۳۱): gallery/gmt-china-iran-adaptations.md
       - بازتولید شکل‌های مقالات علمی: reproductions/index.md
       - بانک داده‌های علوم زمین ایران: datasets/index.md
       - ابزارهای تعاملی GMT: tools/index.md

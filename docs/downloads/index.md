@@ -4,7 +4,7 @@
 
 ---
 
-## ۱. اسکریپت‌های ۱۳ مثال علمی و تاریخی (GMT 6.8 و PyGMT)
+## ۱. اسکریپت‌های ۳۱ مثال علمی، آموزشی و تاریخی (GMT 6.8 و PyGMT)
 
 | شماره | عنوان مثال و صفحه آموزش | اسکریپت قابل دانلود | تصویر خروجی |
 | :---: | :--- | :--- | :--- |
@@ -27,6 +27,18 @@
 | **۱۷** | [نیمرخ نواری ایران از خلیج فارس تا دریای خزر](../gallery/advanced-iran-atlas.md) | <a class="dl-btn dl-btn-primary" href="../assets/scripts/17_iran_swath_profile.sh" download>⬇️ 17_iran_swath_profile.sh</a> | [مشاهده PNG](../assets/figures/fig17_iran_swath_profile.png) |
 | **۱۸** | [نمای کروی زمین و کمربند آلپ–هیمالیا (`-JG`)](../gallery/advanced-iran-atlas.md) | <a class="dl-btn dl-btn-primary" href="../assets/scripts/18_iran_orthographic_globe.sh" download>⬇️ 18_iran_orthographic_globe.sh</a> | [مشاهده PNG](../assets/figures/fig18_iran_orthographic_globe.png) |
 | **۱۹** | [حوضه دریاچه ارومیه و گسل شمال تبریز با `gmt inset`](../gallery/advanced-iran-atlas.md) | <a class="dl-btn dl-btn-primary" href="../assets/scripts/19_urmia_basin_inset.sh" download>⬇️ 19_urmia_basin_inset.sh</a> | [مشاهده PNG](../assets/figures/fig19_urmia_basin_inset.png) |
+| **۲۰** | [کارگاه AGU 2024 درس ۱ — چیدمان چندقابی ۲×۲ ایران، هرمز و خزر (`subplot`)](../tutorials/agu24-workshop.md) | <a class="dl-btn dl-btn-primary" href="../assets/scripts/20_agu24_tut01_subplots_iran.sh" download>⬇️ 20_agu24_tut01_subplots_iran.sh</a> | [مشاهده PNG](../assets/figures/fig20_agu24_tut01_subplots_iran.png) |
+| **۲۱** | [کارگاه AGU 2024 درس ۲ — تحلیل طول گسل‌های فعال ایران با `pandas` و PyGMT](../tutorials/agu24-workshop.md) | <a class="dl-btn dl-btn-primary" href="../assets/scripts/21_agu24_tut02_pandas_geopandas_iran.py" download>⬇️ 21_agu24_tut02_pandas_geopandas_iran.py</a> | [مشاهده PNG](../assets/figures/fig21_agu24_tut02_pandas_geopandas_iran.png) |
+| **۲۲** | [کارگاه AGU 2024 درس ۳ — ژئوئید EGM2008 ایران، سایه‌روشن توپوگرافی و `xarray`](../tutorials/agu24-workshop.md) | <a class="dl-btn dl-btn-primary" href="../assets/scripts/22_agu24_tut03_xarray_geoid_iran.sh" download>⬇️ 22_agu24_tut03_xarray_geoid_iran.sh</a> | [مشاهده PNG](../assets/figures/fig22_agu24_tut03_xarray_geoid_iran.png) |
+| **۲۳** | [کارگاه AGU 2024 درس ۴ — سازوکار کانونی (`meca`) و نیمرخ برخوردی زاگرس (`project`)](../tutorials/agu24-workshop.md) | <a class="dl-btn dl-btn-primary" href="../assets/scripts/23_agu24_tut04_geophysics_zagros_profile.sh" download>⬇️ 23_agu24_tut04_geophysics_zagros_profile.sh</a> | [مشاهده PNG](../assets/figures/fig23_agu24_tut04_geophysics_zagros_profile.png) |
+| **۲۴** | [کارگاه AGU 2024 درس ۵ — نمای سه‌بعدی سیاره‌ای آتشفشان المپوس مریخ (`@mars_relief`)](../tutorials/agu24-workshop.md) | <a class="dl-btn dl-btn-primary" href="../assets/scripts/24_agu24_tut05_mars_olympus_3d.sh" download>⬇️ 24_agu24_tut05_mars_olympus_3d.sh</a> | [مشاهده PNG](../assets/figures/fig24_agu24_tut05_mars_olympus_3d.png) |
+| **۲۵** | [کارگاه AGU 2024 درس ۶ — مرز شب و روز زمین روی ایران و پویانمایی کره چرخان](../tutorials/agu24-workshop.md) | <a class="dl-btn dl-btn-primary" href="../assets/scripts/25_agu24_tut06_spinning_earth_iran.sh" download>⬇️ 25_agu24_tut06_spinning_earth_iran.sh</a> | [مشاهده PNG](../assets/figures/fig25_agu24_tut06_daynight_iran.png) |
+| **۲۶** | [آنومالی مغناطیسی پوسته ایران و کمربندهای افیولیتی (`@earth_wdmam_03m`)](../gallery/gmt-china-iran-adaptations.md) | <a class="dl-btn dl-btn-primary" href="../assets/scripts/26_iran_emag2_magnetic_anomaly.sh" download>⬇️ 26_iran_emag2_magnetic_anomaly.sh</a> | [مشاهده PNG](../assets/figures/fig26_iran_emag2_magnetic_anomaly.png) |
+| **۲۷** | [نمودار دو-محوره بزرگا–زمان (M–T) و فراوانی سالانه زمین‌لرزه‌های ایران](../gallery/gmt-china-iran-adaptations.md) | <a class="dl-btn dl-btn-primary" href="../assets/scripts/27_iran_earthquake_mt_diagram.sh" download>⬇️ 27_iran_earthquake_mt_diagram.sh</a> | [مشاهده PNG](../assets/figures/fig27_iran_earthquake_mt_diagram.png) |
+| **۲۸** | [نمودار گل‌سرخ امتداد گسل‌های فعال زاگرس، البرز و شرق ایران (`gmt rose`)](../gallery/gmt-china-iran-adaptations.md) | <a class="dl-btn dl-btn-primary" href="../assets/scripts/28_iran_fault_azimuth_rose.sh" download>⬇️ 28_iran_fault_azimuth_rose.sh</a> | [مشاهده PNG](../assets/figures/fig28_iran_fault_azimuth_rose.png) |
+| **۲۹** | [نقشه ۳۱ استان ایران (Natural Earth 10m) و کشورهای همسایه (DCW)](../gallery/gmt-china-iran-adaptations.md) | <a class="dl-btn dl-btn-primary" href="../assets/scripts/29_iran_provinces_neighbors_dcw.sh" download>⬇️ 29_iran_provinces_neighbors_dcw.sh</a> | [مشاهده PNG](../assets/figures/fig29_iran_provinces_neighbors_dcw.png) |
+| **۳۰** | [ژرفاسنجی خلیج فارس و مکران و حریم‌های فاصله‌ای سواحل ایران (`LDIST`)](../gallery/gmt-china-iran-adaptations.md) | <a class="dl-btn dl-btn-primary" href="../assets/scripts/30_persian_gulf_makran_coast_buffer.sh" download>⬇️ 30_persian_gulf_makran_coast_buffer.sh</a> | [مشاهده PNG](../assets/figures/fig30_persian_gulf_makran_coast_buffer.png) |
+| **۳۱** | [مدل سه‌بعدی صفحه گسلش محدود و پس‌لرزه‌های زمین‌لرزه سرپل ذهاب (`plot3d`)](../gallery/gmt-china-iran-adaptations.md) | <a class="dl-btn dl-btn-primary" href="../assets/scripts/31_sarpol_3d_finite_fault_slip.sh" download>⬇️ 31_sarpol_3d_finite_fault_slip.sh</a> | [مشاهده PNG](../assets/figures/fig31_sarpol_3d_finite_fault_slip.png) |
 
 ---
 
@@ -41,3 +53,4 @@
 | **`fetch_gcmt_and_extras.py`** | استخراج تانسورهای گشتاور USGS/GCMT و برش‌های تاریخی Cliopatria | <a class="dl-btn" href="../assets/scripts/fetch_gcmt_and_extras.py" download>⬇️ دانلود fetch_gcmt_and_extras.py</a> |
 | **`iran_active_faults_gem_normalized.csv`** | جدول نرمال‌سازی‌شده ۷۲۶ قطعه گسل فعال ایران (`CC-BY-SA-4.0`) | <a class="dl-btn" href="../assets/scripts/iran_active_faults_gem_normalized.csv" download>⬇️ دانلود CSV گسل‌ها</a> |
 | **`iran_cliopatria_slices.csv`** | فراداده برش‌های تاریخی استخراج‌شده از Cliopatria (`Apache-2.0`) | <a class="dl-btn" href="../assets/scripts/iran_cliopatria_slices.csv" download>⬇️ دانلود CSV تاریخی</a> |
+| **`iran_provinces_ne10m.gmt`** | چندضلعی برداری ۳۱ استان ایران در قالب استاندارد GMT (`Natural Earth 10m`, `CC0`) | <a class="dl-btn" href="../assets/scripts/iran_provinces_ne10m.gmt" download>⬇️ دانلود مرز ۳۱ استان ایران</a> |

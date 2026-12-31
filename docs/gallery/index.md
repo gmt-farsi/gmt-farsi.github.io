@@ -1,9 +1,9 @@
 # گالری کامل نقشه‌های اجرا و اعتبارسنجی‌شده
 
-تمامی ۲۲ تصویر زیر به‌طور واقعی با **GMT `6.8.0`** و **PyGMT `v0.16.0`** از داده‌های عددی واقعی اجرا، ذخیره و پیش از انتشار **به‌صورت چشمی بررسی** شده‌اند. هیچ تصویر تزیینی یا ساختگی در این گالری وجود ندارد.
+تمامی ۳۴ تصویر زیر به‌طور واقعی با **GMT `6.8.0`** و **PyGMT `v0.16.0`** از داده‌های عددی واقعی اجرا، ذخیره و پیش از انتشار **به‌صورت چشمی بررسی** شده‌اند. هیچ تصویر تزیینی یا ساختگی در این گالری وجود ندارد.
 
 <div class="download-bar">
-  <a class="dl-btn dl-btn-primary" href="../downloads/">⬇️ فهرست دانلود مستقیم تمام ۱۹ اسکریپت مثال‌ها و کدهای پایتون</a>
+  <a class="dl-btn dl-btn-primary" href="../downloads/">⬇️ فهرست دانلود مستقیم تمام ۳۱ اسکریپت مثال‌ها و کدهای پایتون</a>
   <a class="dl-btn" href="../assets/scripts/gmt_persian.py" download="gmt_persian.py">✍️ دانلود مستقیم gmt_persian.py</a>
 </div>
 
@@ -95,5 +95,53 @@
   <div class="atlas-card">
     <a href="../historical/persian-empires/"><img src="../assets/figures/hist_seljuk_1090ce.png" alt="سلجوقیان ۱۰۹۴ م"></a>
     <div class="atlas-card-body"><span class="atlas-badge">تاریخ • Cliopatria</span><h3><a href="../historical/persian-empires/">تاریخی ۴: سلجوقیان بزرگ (۱۰۹۴ م.)</a></h3><p>عصر ملکشاه و نظام‌الملک + اصفهان.</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="../tutorials/agu24-workshop/"><img src="../assets/figures/fig20_agu24_tut01_subplots_iran.png" alt="کارگاه AGU24 درس ۱ چیدمان ۲×۲ ایران"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">AGU24 • subplot</span><h3><a href="../tutorials/agu24-workshop/">شکل ۲۰: چیدمان چندقابی ۲×۲ ایران</a></h3><p>توپوگرافی ایران، خزر، هرمز و پروفیل ۳۵° شمالی.</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="../tutorials/agu24-workshop/"><img src="../assets/figures/fig21_agu24_tut02_pandas_geopandas_iran.png" alt="کارگاه AGU24 درس ۲ طول گسل‌های ایران"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">AGU24 • pandas + PyGMT</span><h3><a href="../tutorials/agu24-workshop/">شکل ۲۱: طبقه‌بندی طول گسل‌ها با pandas</a></h3><p>رنگ‌بندی ۷۲۶ گسل فعال ایران بر پایه طول ژئودتیک.</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="../tutorials/agu24-workshop/"><img src="../assets/figures/fig22_agu24_tut03_xarray_geoid_iran.png" alt="کارگاه AGU24 درس ۳ ژئوئید ایران و xarray"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">AGU24 • xarray</span><h3><a href="../tutorials/agu24-workshop/">شکل ۲۲: ژئوئید EGM2008 و سایه‌روشن</a></h3><p>تلفیق شبکه ژئوئید با سایه‌روشن توپوگرافی و نیمرخ xarray.</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="../tutorials/agu24-workshop/"><img src="../assets/figures/fig23_agu24_tut04_geophysics_zagros_profile.png" alt="کارگاه AGU24 درس ۴ ژئوفیزیک زاگرس"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">AGU24 • project + meca</span><h3><a href="../tutorials/agu24-workshop/">شکل ۲۳: سازوکار کانونی و نیمرخ زاگرس</a></h3><p>تصویر کانون زمین‌لرزه‌ها در راستای نیمرخ برخوردی.</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="../tutorials/agu24-workshop/"><img src="../assets/figures/fig24_agu24_tut05_mars_olympus_3d.png" alt="کارگاه AGU24 درس ۵ آتشفشان المپوس مریخ"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">AGU24 • سیاره‌ای 3D</span><h3><a href="../tutorials/agu24-workshop/">شکل ۲۴: توپوگرافی سه‌بعدی المپوس مریخ</a></h3><p>داده MOLA مریخ و قیاس ارتفاع با قله دماوند.</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="../tutorials/agu24-workshop/"><img src="../assets/figures/fig25_agu24_tut06_daynight_iran.png" alt="کارگاه AGU24 درس ۶ شب و روز زمین روی ایران"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">AGU24 • solar + clip</span><h3><a href="../tutorials/agu24-workshop/">شکل ۲۵: مرز شب و روز زمین روی ایران</a></h3><p>تلفیق تصویر روز و چراغ شهرهای ایران در شب.</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="gmt-china-iran-adaptations/"><img src="../assets/figures/fig26_iran_emag2_magnetic_anomaly.png" alt="آنومالی مغناطیسی پوسته ایران"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">مغناطیس • WDMAM</span><h3><a href="gmt-china-iran-adaptations/">شکل ۲۶: آنومالی مغناطیسی پوسته ایران</a></h3><p>کمربندهای افیولیتی و کمان ماگمایی ارومیه–دختر.</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="gmt-china-iran-adaptations/"><img src="../assets/figures/fig27_iran_earthquake_mt_diagram.png" alt="نمودار بزرگا زمان زمین‌لرزه‌های ایران"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">لرزه‌شناسی • M–T</span><h3><a href="gmt-china-iran-adaptations/">شکل ۲۷: نمودار دو-محوره M–T ایران</a></h3><p>۵۶ سال رخدادهای بزرگ و فراوانی سالانه زمین‌لرزه‌ها.</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="gmt-china-iran-adaptations/"><img src="../assets/figures/fig28_iran_fault_azimuth_rose.png" alt="گل‌سرخ امتداد گسل‌های فعال ایران"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">ساختاری • rose</span><h3><a href="gmt-china-iran-adaptations/">شکل ۲۸: گل‌سرخ امتداد گسل‌های ایران</a></h3><p>مقایسه وزنی زاگرس، البرز–کپه‌داغ و شرق ایران.</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="gmt-china-iran-adaptations/"><img src="../assets/figures/fig29_iran_provinces_neighbors_dcw.png" alt="نقشه استان‌های ایران و کشورهای همسایه"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">مرزها • DCW + NE10m</span><h3><a href="gmt-china-iran-adaptations/">شکل ۲۹: ۳۱ استان ایران و همسایگان</a></h3><p>سیستم مخروطی لامبرت + کلانشهرها و همسایگان DCW.</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="gmt-china-iran-adaptations/"><img src="../assets/figures/fig30_persian_gulf_makran_coast_buffer.png" alt="ژرفاسنجی و حریم فاصله‌ای خلیج فارس و مکران"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">دریایی • LDIST</span><h3><a href="gmt-china-iran-adaptations/">شکل ۳۰: ژرفاسنجی و حریم سواحل ایران</a></h3><p>بافرهای ۵۰، ۱۰۰ و ۱۵۰ کیلومتری سواحل جنوب ایران.</p></div>
+  </div>
+  <div class="atlas-card">
+    <a href="gmt-china-iran-adaptations/"><img src="../assets/figures/fig31_sarpol_3d_finite_fault_slip.png" alt="مدل سه‌بعدی گسل محدود سرپل ذهاب"></a>
+    <div class="atlas-card-body"><span class="atlas-badge">گسل محدود • plot3d</span><h3><a href="gmt-china-iran-adaptations/">شکل ۳۱: صفحه سه‌بعدی لغزش سرپل ذهاب</a></h3><p>زیرصفحه‌های لغزش هم‌لرزه‌ای و پس‌لرزه‌ها در فضای 3D.</p></div>
   </div>
 </div>
